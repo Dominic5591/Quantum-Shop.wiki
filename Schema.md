@@ -1,4 +1,4 @@
-# Database Schema for Amazon clone
+# Database Schema for QuantumShop - Amazon clone
 
 ## Table: users
 
