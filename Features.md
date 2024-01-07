@@ -1,5 +1,5 @@
 # Feature List
-A list of features for an Amazon clone, outlining components and functionalities.
+A list of features for QuantumShop an Amazon clone, outlining components and functionalities.
 
 ## 1. Hosting (0.5 days)
  - hosting site on Render
