@@ -9,7 +9,7 @@ A list of features for QuantumShop an Amazon clone, outlining components and fun
  - Guest/demo login option.
  - Certain features are not available without logging in. 
 
-## 3. Review/Rating Functionality - CRUD (1 day)
+## 3. Review/Rating - CRUD (1 day)
  - Users can rate/review products
  - Users can edit/delete their reviews
 
