@@ -5,7 +5,7 @@
 | Column Name    | Data Type | Details                                  |
 |-----------------|-----------|------------------------------------------|
 | id              | bigint    | not null, primary key                     |
-|name             | string    | not null, indexed, unique                 |
+| name            | string    | not null, indexed, unique                 |
 | email          | string    | not null, indexed, unique                 |
 | password_digest| string    | not null                                 |
 | session_token  | string    | not null, indexed, unique                |
@@ -54,6 +54,21 @@
 | quantity    | integer   | not null                           |
 | created_at  | datetime  | not null                           |
 | updated_at  | datetime  | not null                           |
+
+---
+
+## Table: reviews
+
+| Column Name  | Data Type | Details                           |
+|--------------|-----------|-----------------------------------|
+| id           | bigint    | not null, primary key              |
+| user_id      | bigint    | not null, indexed, foreign key     |
+| product_id   | bigint    | not null, indexed, foreign key     |
+| rating       | integer   | not null                           |
+| title        | string    | not null                           |
+| content      | text      | not null                           |
+| created_at   | datetime  | not null                           |
+| updated_at   | datetime  | not null                           |
 
 - Index on `cart_id`
 - Index on `product_id`
