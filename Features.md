@@ -27,4 +27,4 @@ A list of features for QuantumShop an Amazon clone, outlining components and fun
  - Display info about user
  - Edit profile info
 
-## 7. Production README (0.5 days)
+## 8. Production README (0.5 days)
