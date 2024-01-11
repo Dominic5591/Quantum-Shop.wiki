@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### Users
-- `GET /api/users` - Returns user information for displayed products and enables User Search feature.
+- `GET /api/users` - Returns user information
 - `POST /api/users` - Sign up new users.
 
 ### Session
@@ -17,13 +17,10 @@
 ### Products
 - `GET /api/products` - Returns relevant products (filtered by data/params).
 - `GET /api/products/:id` - Returns details of a specific product.
-- `POST /api/products` - Adds a new product to the inventory.
-- `PATCH /api/products/:id` - Edit product details.
-- `DELETE /api/products/:id` - Remove a product from the inventory.
 
 ### Carts
-- `GET /api/carts` - Returns a list of user carts.
-- `GET /api/carts/:id` - Returns details of a specific user cart.
+- `GET /api/carts` - Returns a cart
+- `GET /api/carts/:id` - Returns a specific user cart.
 - `POST /api/carts` - Creates a new user cart.
 - `PATCH /api/carts/:id` - Updates a user cart.
 - `DELETE /api/carts/:id` - Deletes a user cart.
