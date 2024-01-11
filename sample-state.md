@@ -37,16 +37,10 @@
         description: "info about product"
       }
     },
-    cart: {
-      1: {
-        id: 1,
-        userId: 2,
-      }
-    },
     cartItems: {
       1: {
         id: 1,
-        cartId: 2,
+        userId: 2,
         productId: 1,
         quantity: 3,
       }
