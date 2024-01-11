@@ -12,9 +12,9 @@
 | `created_at`     | datetime  | not null                                 |
 |` updated_at`     | datetime  | not null                                 |
 
-- Index on `username`, unique: true
-- Index on `email`, unique: true
-- `has_one` `cart`
+- Index on `username, unique: true`
+- Index on `email, unique: true`
+- `has_one :cart`
 
 ---
 
@@ -29,7 +29,7 @@
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
 
-- `has_many` `reviews`
+- `has_many :reviews`
 ---
 
 ## `carts`
@@ -43,6 +43,7 @@
 
 - Index on `user_id`
 - `belongs_to :user`
+- `has_many cart_items`
 
 ---
 
@@ -56,6 +57,9 @@
 | `quantity`    | integer   | not null                           |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
+
+- Index on `cart_id, unique: true`
+- `belongs_to :cart`
 
 ---
 
