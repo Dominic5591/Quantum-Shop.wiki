@@ -1,1 +1,0 @@
-[Home](https://github.com/Dominic5591/Quantum-Shop/wiki)
