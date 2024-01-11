@@ -14,7 +14,7 @@
 
 - Index on `username, unique: true`
 - Index on `email, unique: true`
-- `has_one :cart`
+- `has_many :cart_items`
 
 ---
 
