@@ -9,22 +9,25 @@ A list of features for QuantumShop an Amazon clone, outlining components and fun
  - Guest/demo login option.
  - Certain features are not available without logging in. 
 
-## 3. Review/Rating - CRUD (1 day)
- - Users can rate/review products
- - Users can edit/delete their reviews
+## 3. Product Listings (1.5 days)
+ - Users can view index of products
+ - Users can view a specific product
 
 ## 4. Shopping Cart - CRUD (1.5 days)
   - Users can add items to cart and remove items from cart.
   - Users can delete/edit items
 
-## 5. Product Listings (1.5 days)
- - Create product listings
+## 5. Review/Rating - CRUD (1 day)
+ - Users can rate/review products
+ - Users can edit/delete their reviews
 
 ## 6. Search (2 days)
  - Search bar with filters
 
-## 7. User Profile (1.5 days)
+## 7. Production README (0.5 days)
+
+# Bonus
+
+## 8. User Profile (1.5 days)
  - Display info about user
  - Edit profile info
-
-## 8. Production README (0.5 days)
