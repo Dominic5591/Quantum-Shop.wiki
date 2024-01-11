@@ -14,6 +14,7 @@
 
 - Index on `username`, unique: true
 - Index on `email`, unique: true
+- `has_one` `cart`
 
 ---
 
@@ -28,6 +29,7 @@
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
 
+- `has_many` `reviews`
 ---
 
 ## `carts`
@@ -70,7 +72,5 @@
 | `created_at`   | datetime  | not null                           |
 | `updated_at`   | datetime  | not null                           |
 
-- Index on `cart_id`
 - Index on `product_id`
-- `belongs_to :cart`
 - `belongs_to :product`
