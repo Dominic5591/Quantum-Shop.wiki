@@ -1,6 +1,6 @@
 # Database Schema for QuantumShop - Amazon clone
 
-## Table: users
+## `users`
 
 | Column Name    | Data Type | Details                                  |
 |-----------------|-----------|------------------------------------------|
@@ -17,7 +17,7 @@
 
 ---
 
-## Table: products
+## `products`
 
 | Column Name | Data Type | Details                           |
 |-------------|-----------|-----------------------------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## Table: carts
+## `carts`
 
 | Column Name | Data Type | Details                           |
 |-------------|-----------|-----------------------------------|
@@ -44,7 +44,7 @@
 
 ---
 
-## Table: cart_items
+## `cart_items`
 
 | Column Name | Data Type | Details                           |
 |-------------|-----------|-----------------------------------|
@@ -57,7 +57,7 @@
 
 ---
 
-## Table: reviews
+## `reviews`
 
 | Column Name  | Data Type | Details                           |
 |--------------|-----------|-----------------------------------|
