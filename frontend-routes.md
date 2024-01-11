@@ -6,7 +6,7 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/product
++ `/product`
   + `ProductIndex`
 + `/product/:productId`
   + `ProductDetails`
