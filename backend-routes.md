@@ -18,13 +18,6 @@
 - `GET /api/products` - Returns relevant products (filtered by data/params).
 - `GET /api/products/:id` - Returns details of a specific product.
 
-### Carts
-- `GET /api/carts` - Returns a cart
-- `GET /api/carts/:id` - Returns a specific user cart.
-- `POST /api/carts` - Creates a new user cart.
-- `PATCH /api/carts/:id` - Updates a user cart.
-- `DELETE /api/carts/:id` - Deletes a user cart.
-
 ### Cart Items
 - `POST /api/cart_items` - Adds a product to the user's cart.
 - `PATCH /api/cart_items/:id` - Updates the quantity of a product in the user's cart.
