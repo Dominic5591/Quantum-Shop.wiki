@@ -2,6 +2,10 @@
 
 + `/`
   + `Home`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
 + `/product/:productId`
   + `ProductDetails`
 + `/cart`
@@ -9,10 +13,6 @@
     + `CartItem`
 + `/account`
   + `UserProfile`
-+ `/login`
-  + `Login`
-+ `/signup`
-   + `Signup`
 + `/reviews/:productId`
   + `ProductReviews`
     + `ReviewItem`
