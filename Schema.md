@@ -30,20 +30,6 @@
 | `updated_at`  | datetime  | not null                           |
 
 - `has_many :reviews`
----
-
-## `carts`
-
-| Column Name | Data Type | Details                           |
-|-------------|-----------|-----------------------------------|
-| `id`          | bigint    | not null, primary key              |
-| `user_id`     | bigint    | not null, indexed, foreign key     |
-| `created_at`  | datetime  | not null                           |
-| `updated_at`  | datetime  | not null                           |
-
-- Index on `user_id`
-- `belongs_to :user`
-- `has_many cart_items`
 
 ---
 
@@ -52,14 +38,14 @@
 | Column Name | Data Type | Details                           |
 |-------------|-----------|-----------------------------------|
 | `id`          | bigint    | not null, primary key              |
-| `cart_id`     | bigint    | not null, indexed, foreign key     |
+| `user_id`     | bigint    | not null, indexed, foreign key     |
 | `product_id`  | bigint    | not null, indexed, foreign key     |
 | `quantity`    | integer   | not null                           |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
 
 - Index on `cart_id, unique: true`
-- `belongs_to :cart`
+- `belongs_to :user`
 
 ---
 
