@@ -1,6 +1,6 @@
 Welcome to the QuantumShop Wiki!
 
-[QuantumShop Live](https://quantumshop.onrender.com/)
+[QuantumShop Live](https://quantumshop.onrender.com/){:target="_blank"}
 
 + [Features](Features)
 + [Schema](Schema)
